@@ -31,5 +31,5 @@
 
 양지후 (Jihu Yang)
 
-김예진 ()
+김예진 (Yedindin)
 
