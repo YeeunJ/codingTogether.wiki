@@ -2,7 +2,7 @@
 설명
 
 ## 목차
-### [0. Home](https://github.com/YeeunJ/codingTogether/wiki)
+### 0. [Home](https://github.com/YeeunJ/codingTogether/wiki)
 
 ### 1. 서비스
 서비스 상세
