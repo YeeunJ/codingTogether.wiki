@@ -23,7 +23,7 @@
 ## Who Are We
 정예은 (YeeunJ)
 
-최승아 ()
+최승아 (ChoiSeungA)
 
 김빛나리 (KimBitnari-hgu)
 
