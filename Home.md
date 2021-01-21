@@ -27,7 +27,7 @@
 
 김빛나리 (KimBitnari-hgu)
 
-김수현 ()
+김수현 (21700119)
 
 양지후 (Jihu Yang)
 
